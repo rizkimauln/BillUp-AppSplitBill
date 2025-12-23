@@ -37,8 +37,8 @@ class ResultActivity : AppCompatActivity() {
     private lateinit var lastReceiptData: ReceiptData // Menyimpan data untuk dikirim ke Intent
     private var selectedContacts: ArrayList<Contact>? = null
 
-    // API Key TabScanner dari Anda
-    private val API_KEY = "djSaXlBOS47VHbTGWP7Yc1NMHhvmf7PQYyUeFBQRMiqaQVTLQCCpyL4wQIsCvBWd"
+    // API Key TabScanner
+    private val API_KEY = "Masukan API Tabscanner.com"
 
     // Client OkHttp dengan timeout yang cukup panjang karena proses OCR butuh waktu
     private val client = OkHttpClient.Builder()
